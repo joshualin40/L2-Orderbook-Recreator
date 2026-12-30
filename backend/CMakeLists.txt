@@ -11,7 +11,7 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(databento)
 
-add_executable(build src/main.cpp src/helpers.cpp src/order.cpp src/orderbook.cpp src/eventlog.cpp 
+add_executable(orderbook src/main.cpp src/helpers.cpp src/order.cpp src/orderbook.cpp src/eventlog.cpp 
 src/L2snapshot.cpp)
 
 
@@ -19,4 +19,4 @@ target_include_directories(build PRIVATE
     ${CMAKE_SOURCE_DIR}/include
 )
 
-target_link_libraries(build PRIVATE databento::databento)
+target_link_libraries(orderbook PRIVATE databento::databento)

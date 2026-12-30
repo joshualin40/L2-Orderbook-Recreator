@@ -102,7 +102,7 @@ make
 
 **4. Run**
 ```bash
-./example
+./orderbook
 ```
 
 ### Frontend (Open a new terminal while backend runs)

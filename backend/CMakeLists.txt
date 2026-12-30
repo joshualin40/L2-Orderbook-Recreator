@@ -1,6 +1,6 @@
 # CMakeLists.txt
 cmake_minimum_required(VERSION 3.24)
-
+set(CMAKE_CXX_STANDARD 17)
 project(databento_historical_example)
 include(FetchContent)
 
@@ -11,12 +11,12 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(databento)
 
-add_executable(example src/main.cpp src/helpers.cpp src/order.cpp src/orderbook.cpp src/eventlog.cpp 
+add_executable(build src/main.cpp src/helpers.cpp src/order.cpp src/orderbook.cpp src/eventlog.cpp 
 src/L2snapshot.cpp)
 
 
-target_include_directories(example PRIVATE
+target_include_directories(build PRIVATE
     ${CMAKE_SOURCE_DIR}/include
 )
 
-target_link_libraries(example PRIVATE databento::databento)
+target_link_libraries(build PRIVATE databento::databento)

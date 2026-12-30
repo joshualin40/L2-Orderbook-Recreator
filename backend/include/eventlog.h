@@ -1,11 +1,7 @@
 #pragma once
 
-#ifndef EVENTLOG_H
-#define EVENTLOG_H
-
 #include "order.h"
-#include <vector>
-#include <iostream>
+
 class Eventlog
 {
     private: 
@@ -20,4 +16,3 @@ class Eventlog
     
 };
 
-#endif

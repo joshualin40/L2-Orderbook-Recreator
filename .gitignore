@@ -8,6 +8,8 @@
 # Custom folder icons
 Icon
 
+.vsocde/c_cpp_properties.json
+
 
 # Volume root files
 .DocumentRevisions-V100
@@ -64,4 +66,4 @@ backend/install_manifest.txt
 backend/compile_commands.json
 backend/CTestTestfile.cmake
 backend/_deps/
-backend/CMakeUserPresets.json
+backend/CMakeUserPresets.json.vscode/c_cpp_properties.json

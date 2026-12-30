@@ -1,8 +1,5 @@
 #pragma once
 
-#ifndef ORDER_H
-#define ORDER_H
-
 #include <cstdint> // uint64_t, uint32_t, uint8_t, int64_t, int32_t etc.
 #include <string>
 #include <sstream> 
@@ -44,5 +41,3 @@ class Order
         void setQuantity(uint32_t new_quantity);
         
 };
-
-#endif

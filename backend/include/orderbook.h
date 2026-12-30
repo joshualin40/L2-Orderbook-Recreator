@@ -1,8 +1,5 @@
 #pragma once
 
-#ifndef ORDERBOOK_H
-#define ORDERBOOK_H
-
 #include "order.h"
 #include "L2snapshot.h"
 #include <map> 
@@ -13,6 +10,7 @@
 #include <unordered_map>
 #include <deque>
 #include <vector>
+#include <cstdint> 
 
 // start with implementation of OrderBook class with just 
 class Orderbook
@@ -52,6 +50,5 @@ class Orderbook
         std::vector<std::pair<int64_t, int64_t>> getAskLevels();
 };
 
-#endif
 
 

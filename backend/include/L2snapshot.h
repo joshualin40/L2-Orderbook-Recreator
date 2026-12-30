@@ -1,6 +1,4 @@
 #pragma once
-#ifndef L2snapshot_h
-#define L2snapshot_h
 
 #include <map>
 #include <iostream>
@@ -20,4 +18,3 @@ struct L2snapshot
     std::string getTimeStamp() const; 
 };
 
-#endif 

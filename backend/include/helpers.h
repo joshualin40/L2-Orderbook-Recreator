@@ -1,11 +1,9 @@
 #pragma once
 
-#ifndef HELPERS_H
-#define HELPERS_H
-
 #include <string>
 #include <iomanip>
 #include <sstream> 
+#include <cstdint> 
 
 
 // for the 2018-08-21 first input
@@ -19,9 +17,5 @@ uint64_t toNanoSeconds(std::string string_);
 
 std::string timetoString(uint64_t time);
 
-
 // for ticker input 
 bool isValidTicker(std::string string_); // to be implemented
-
-
-#endif
